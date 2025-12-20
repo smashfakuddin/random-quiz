@@ -35,7 +35,7 @@ export default function QuizSlider({ quizzes }: { quizzes: Quiz[] }) {
     const percentage = Math.round((score / quizzes.length) * 100);
 
     return (
-      <div className="max-w-3xl  h-[70vh] mx-auto p-6 border rounded-lg overflow-scroll">
+      <div className="max-w-5xl  h-[70vh] mx-auto p-6 border rounded-lg overflow-scroll">
         <div className=" top-0 mx-auto sticky bg-gray-600" >
           <h2 className="text-2xl font-bold mb-4 text-center">Quiz Summary</h2>
 
@@ -93,7 +93,7 @@ export default function QuizSlider({ quizzes }: { quizzes: Quiz[] }) {
   }
 
   return (
-    <div className="max-w-xl mx-auto p-6 border rounded-lg">
+    <div className="max-w-4xl w-full mx-auto p-6 border rounded-lg">
       <h2 className="text-lg font-semibold mb-4">
         {currentIndex + 1}. {currentQuiz.question}
       </h2>

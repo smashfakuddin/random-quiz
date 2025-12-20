@@ -23,6 +23,7 @@ import {
 import { PlusIcon, Loader2 } from "lucide-react";
 import { getRandomQuizzes } from "@/db/queries";
 import QuizSlider from "./quizz-slider";
+import { toast } from "sonner";
 
 export default function QuizStarter() {
   const router = useRouter();
@@ -34,7 +35,7 @@ export default function QuizStarter() {
 
   const [level, setLevel] = useState<string | null>(searchParams.get("level"));
   const [amount, setAmount] = useState<number>(
-    Number(searchParams.get("amount")) || 10
+    Number(searchParams.get("amount")) || 5
   );
   const [time, setTime] = useState<number | null>(
     Number(searchParams.get("time")) || null
@@ -53,9 +54,14 @@ export default function QuizStarter() {
     setLoading(true);
     try {
       const levelParam = searchParams.get("level") || undefined;
-      const amountParam = Number(searchParams.get("amount")) || 10;
+      const amountParam = Number(searchParams.get("amount")) || 5;
 
       const data = await getRandomQuizzes(amountParam, levelParam);
+      if (data.length > 0) {
+        toast.success(`Total ${data.length} Quiz Created!!`);
+      } else {
+        toast.error(`Your Requested Quiz unable to generate`);
+      }
       setQuizzes(data);
       setQuizzes(data);
     } catch (err) {
@@ -68,7 +74,9 @@ export default function QuizStarter() {
   return (
     <>
       {startQuiz ? (
-        <div>{quizzes.length > 0 && <QuizSlider quizzes={quizzes} />}</div>
+        <div className=" w-4xl">
+          {quizzes.length > 0 && <QuizSlider quizzes={quizzes} />}
+        </div>
       ) : (
         <Card className="w-full max-w-4xl">
           <CardHeader>
