@@ -1,7 +1,9 @@
-'use client'
+"use client";
+
+import { useState, useEffect } from "react";
+import { useRouter, useSearchParams } from "next/navigation";
 import {
   Card,
-  CardAction,
   CardContent,
   CardDescription,
   CardFooter,
@@ -18,24 +20,76 @@ import {
   SelectTrigger,
   SelectValue,
 } from "../ui/select";
-import { PlusIcon } from "lucide-react";
-import { useUpdateQueryParam } from "@/hooks/update-params";
+import { PlusIcon, Loader2 } from "lucide-react";
+import { getRandomQuizzes } from "@/db/queries";
+import QuizSlider from "./quizz-slider";
 
 export default function QuizStarter() {
-  const updateParam = useUpdateQueryParam();
+  const router = useRouter();
+  const searchParams = useSearchParams();
+  const [startQuiz, setStartQuiz] = useState(false);
+  const handleStartQuiz = () => {
+    setStartQuiz((prev) => !prev);
+  };
+
+  const [level, setLevel] = useState<string | null>(searchParams.get("level"));
+  const [amount, setAmount] = useState<number>(
+    Number(searchParams.get("amount")) || 10
+  );
+  const [time, setTime] = useState<number | null>(
+    Number(searchParams.get("time")) || null
+  );
+  const [loading, setLoading] = useState(false);
+  const [quizzes, setQuizzes] = useState<any[]>([]);
+  console.log(quizzes);
+  const updateQueryParam = (key: string, value: string | number | null) => {
+    const params = new URLSearchParams(searchParams.toString());
+    if (value === null) params.delete(key);
+    else params.set(key, String(value));
+    router.replace(`?${params.toString()}`);
+  };
+
+  const handleGenerate = async () => {
+    setLoading(true);
+    try {
+      const levelParam = searchParams.get("level") || undefined;
+      const amountParam = Number(searchParams.get("amount")) || 10;
+
+      const data = await getRandomQuizzes(amountParam, levelParam);
+      setQuizzes(data);
+      setQuizzes(data);
+    } catch (err) {
+      console.error("Error fetching quizzes:", err);
+    } finally {
+      setLoading(false);
+    }
+  };
+
   return (
-    <Card className="w-full max-w-4xl">
-      <CardHeader>
-        <CardTitle className="text-4xl font-semibold">Generate Quiz</CardTitle>
-        <CardDescription>
-          You can customize your quiz effortlessly
-        </CardDescription>
-      </CardHeader>
-      <CardContent>
-        <form>
-          <div className="flex gap-6">
-            <Select onValueChange={(value) => updateParam("level", value)}>
-              <SelectTrigger className="w-[180px]">
+    <>
+      {startQuiz ? (
+        <div>{quizzes.length > 0 && <QuizSlider quizzes={quizzes} />}</div>
+      ) : (
+        <Card className="w-full max-w-4xl">
+          <CardHeader>
+            <CardTitle className="text-4xl font-semibold">
+              Generate Quiz
+            </CardTitle>
+            <CardDescription>
+              You can customize your quiz effortlessly
+            </CardDescription>
+          </CardHeader>
+
+          <CardContent className="flex gap-5">
+            {/* Level */}
+            <Select
+              value={level || undefined}
+              onValueChange={(value) => {
+                setLevel(value);
+                updateQueryParam("level", value);
+              }}
+            >
+              <SelectTrigger className="w-45">
                 <SelectValue placeholder="Select Your Level" />
               </SelectTrigger>
               <SelectContent>
@@ -49,8 +103,15 @@ export default function QuizStarter() {
             </Select>
 
             {/* Amount */}
-            <Select onValueChange={(value) => updateParam("amount", value)}>
-              <SelectTrigger className="w-[180px]">
+            <Select
+              value={String(amount)}
+              onValueChange={(value) => {
+                const num = Number(value);
+                setAmount(num);
+                updateQueryParam("amount", num);
+              }}
+            >
+              <SelectTrigger className="w-45">
                 <SelectValue placeholder="Amount of Quiz" />
               </SelectTrigger>
               <SelectContent>
@@ -66,8 +127,15 @@ export default function QuizStarter() {
             </Select>
 
             {/* Time */}
-            <Select onValueChange={(value) => updateParam("time", value)}>
-              <SelectTrigger className="w-[200px]">
+            <Select
+              value={time ? String(time) : undefined}
+              onValueChange={(value) => {
+                const num = Number(value);
+                setTime(num);
+                updateQueryParam("time", num);
+              }}
+            >
+              <SelectTrigger className="w-52">
                 <SelectValue placeholder="Times You want to Take" />
               </SelectTrigger>
               <SelectContent>
@@ -81,14 +149,27 @@ export default function QuizStarter() {
                 </SelectGroup>
               </SelectContent>
             </Select>
-          </div>
-        </form>
-      </CardContent>
-      <CardFooter className="flex-col gap-2">
-        <Button type="submit" className="w-full">
-          Generate Quiz <PlusIcon />
-        </Button>
-      </CardFooter>
-    </Card>
+          </CardContent>
+          <CardFooter className="flex-col ">
+            {quizzes.length > 0 ? (
+              <Button onClick={handleStartQuiz}>Start Quiz</Button>
+            ) : (
+              <Button
+                onClick={handleGenerate}
+                disabled={loading}
+                // className="flex items-center gap-2"
+              >
+                {loading ? (
+                  <Loader2 className="animate-spin h-5 w-5" />
+                ) : (
+                  <PlusIcon />
+                )}
+                Generate Quiz
+              </Button>
+            )}
+          </CardFooter>
+        </Card>
+      )}
+    </>
   );
 }

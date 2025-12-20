@@ -1,0 +1,204 @@
+[
+  {
+    "question": "She has lived in London ___ five years.",
+    "options": ["since", "for", "from", "during"],
+    "correctAnswer": "for",
+    "level": "beginner",
+    "topic": "IELTS Grammar"
+  },
+  {
+    "question": "If I ___ more time, I would travel abroad.",
+    "options": ["have", "had", "will have", "has"],
+    "correctAnswer": "had",
+    "level": "intermediate",
+    "topic": "IELTS Grammar"
+  },
+  {
+    "question": "Neither the teacher nor the students ___ present.",
+    "options": ["is", "was", "are", "be"],
+    "correctAnswer": "are",
+    "level": "intermediate",
+    "topic": "IELTS Grammar"
+  },
+  {
+    "question": "The report must be submitted ___ Friday.",
+    "options": ["at", "in", "on", "by"],
+    "correctAnswer": "by",
+    "level": "beginner",
+    "topic": "IELTS Grammar"
+  },
+  {
+    "question": "Hardly had he arrived ___ it started raining.",
+    "options": ["than", "when", "then", "that"],
+    "correctAnswer": "when",
+    "level": "advanced",
+    "topic": "IELTS Grammar"
+  },
+  {
+    "question": "Choose the correct sentence.",
+    "options": [
+      "She suggested me to apply.",
+      "She suggested I apply.",
+      "She suggested to apply me.",
+      "She suggest I applying."
+    ],
+    "correctAnswer": "She suggested I apply.",
+    "level": "advanced",
+    "topic": "IELTS Grammar"
+  },
+  {
+    "question": "He is not used ___ early in the morning.",
+    "options": ["wake", "to wake", "to waking", "waking"],
+    "correctAnswer": "to waking",
+    "level": "intermediate",
+    "topic": "IELTS Grammar"
+  },
+  {
+    "question": "The train was cancelled ___ the heavy rain.",
+    "options": ["because", "because of", "although", "despite"],
+    "correctAnswer": "because of",
+    "level": "beginner",
+    "topic": "IELTS Grammar"
+  },
+  {
+    "question": "Better results are expected.",
+    "options": [
+      "More better results are expected.",
+      "Better results are expected.",
+      "Most better results are expected.",
+      "Much betterest results are expected."
+    ],
+    "correctAnswer": "Better results are expected.",
+    "level": "beginner",
+    "topic": "IELTS Grammar"
+  },
+  {
+    "question": "She speaks ___ than her sister.",
+    "options": ["more confidently", "most confidently", "confidently more", "confidence"],
+    "correctAnswer": "more confidently",
+    "level": "beginner",
+    "topic": "IELTS Grammar"
+  },
+
+  {
+    "question": "Choose the word closest in meaning to 'rapid'.",
+    "options": ["slow", "quick", "late", "weak"],
+    "correctAnswer": "quick",
+    "level": "beginner",
+    "topic": "IELTS Vocabulary"
+  },
+  {
+    "question": "The government plans to ___ new environmental laws.",
+    "options": ["implement", "ignore", "delay", "cancel"],
+    "correctAnswer": "implement",
+    "level": "intermediate",
+    "topic": "IELTS Vocabulary"
+  },
+  {
+    "question": "His explanation was so ___ that no one understood it.",
+    "options": ["clear", "vague", "simple", "brief"],
+    "correctAnswer": "vague",
+    "level": "intermediate",
+    "topic": "IELTS Vocabulary"
+  },
+  {
+    "question": "The word 'beneficial' is closest in meaning to:",
+    "options": ["harmful", "useful", "dangerous", "boring"],
+    "correctAnswer": "useful",
+    "level": "beginner",
+    "topic": "IELTS Vocabulary"
+  },
+  {
+    "question": "A sudden ___ in temperature was recorded.",
+    "options": ["rise", "rest", "sleep", "fallacy"],
+    "correctAnswer": "rise",
+    "level": "beginner",
+    "topic": "IELTS Vocabulary"
+  },
+  {
+    "question": "The project was completed ___ schedule.",
+    "options": ["in", "on", "at", "by"],
+    "correctAnswer": "on",
+    "level": "beginner",
+    "topic": "IELTS Vocabulary"
+  },
+  {
+    "question": "The scientist made an important ___ to medical research.",
+    "options": ["contribution", "conclusion", "confusion", "conservation"],
+    "correctAnswer": "contribution",
+    "level": "intermediate",
+    "topic": "IELTS Vocabulary"
+  },
+  {
+    "question": "The word 'inevitable' means:",
+    "options": ["avoidable", "certain to happen", "dangerous", "optional"],
+    "correctAnswer": "certain to happen",
+    "level": "intermediate",
+    "topic": "IELTS Vocabulary"
+  },
+  {
+    "question": "He showed great ___ in difficult situations.",
+    "options": ["patience", "patient", "impatient", "patently"],
+    "correctAnswer": "patience",
+    "level": "beginner",
+    "topic": "IELTS Vocabulary"
+  },
+  {
+    "question": "The manager was ___ with the employee’s performance.",
+    "options": ["satisfied", "satisfy", "satisfying", "satisfaction"],
+    "correctAnswer": "satisfied",
+    "level": "beginner",
+    "topic": "IELTS Vocabulary"
+  },
+
+  {
+    "question": "He studied hard, ___ he passed the exam.",
+    "options": ["so", "but", "although", "unless"],
+    "correctAnswer": "so",
+    "level": "beginner",
+    "topic": "IELTS Reading"
+  },
+  {
+    "question": "What does 'play a vital role' mean?",
+    "options": [
+      "To perform in a drama",
+      "To be unimportant",
+      "To be very important",
+      "To be entertaining"
+    ],
+    "correctAnswer": "To be very important",
+    "level": "beginner",
+    "topic": "IELTS Vocabulary"
+  },
+  {
+    "question": "The phrase 'on the other hand' is used to:",
+    "options": [
+      "Add an example",
+      "Show contrast",
+      "Explain a reason",
+      "Summarize"
+    ],
+    "correctAnswer": "Show contrast",
+    "level": "intermediate",
+    "topic": "IELTS Reading"
+  },
+  {
+    "question": "Which sentence expresses a conclusion?",
+    "options": [
+      "For example, many people agree.",
+      "However, the results differ.",
+      "In conclusion, the study was successful.",
+      "Similarly, the trend continues."
+    ],
+    "correctAnswer": "In conclusion, the study was successful.",
+    "level": "beginner",
+    "topic": "IELTS Reading"
+  },
+  {
+    "question": "The word 'they' refers to:",
+    "options": ["previous noun", "verb", "adjective", "idea"],
+    "correctAnswer": "previous noun",
+    "level": "beginner",
+    "topic": "IELTS Reading"
+  }
+]

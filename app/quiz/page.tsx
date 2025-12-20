@@ -1,9 +1,12 @@
 import QuizStarter from "@/components/quiz/quiz-starter";
+import { getRandomQuizzes } from "@/db/queries/index";
 
-export default function page() {
+export default async function page() {
+  // const quiz = await getRandomQuizzes();
+  // console.log(quiz);
   return (
-    <div className="max-w-7xl mx-auto flex items-center justify-center h-[70vh]">
-        <QuizStarter/>
+    <div className="max-w-7xl mx-auto flex flex-col items-center justify-center h-[70vh]">
+      <QuizStarter />
     </div>
-  )
+  );
 }
