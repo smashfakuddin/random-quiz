@@ -72,7 +72,7 @@ export default function QuizStarter() {
   };
 
   return (
-    <div className="">
+    <div className="max-w-4xl w-full">
       {startQuiz ? (
         <div className=" ">
           {quizzes.length > 0 && <QuizSlider quizzes={quizzes} />}
@@ -160,12 +160,12 @@ export default function QuizStarter() {
           </CardContent>
           <CardFooter className="flex-col ">
             {quizzes.length > 0 ? (
-              <Button onClick={handleStartQuiz}>Start Quiz</Button>
+              <Button onClick={handleStartQuiz} className="cursor-pointer">Start Quiz</Button>
             ) : (
               <Button
                 onClick={handleGenerate}
                 disabled={loading}
-                // className="flex items-center gap-2"
+                className="cursor-pointer"
               >
                 {loading ? (
                   <Loader2 className="animate-spin h-5 w-5" />

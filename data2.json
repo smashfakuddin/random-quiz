@@ -1,0 +1,294 @@
+[
+  {
+    "question": "Choose the correct word: 'He insisted ______ paying for the meal.'",
+    "options": ["on", "in", "for", "at"],
+    "correctAnswer": "on",
+    "level": "intermediate",
+    "topic": "Grammar"
+  },
+  {
+    "question": "Select the word closest in meaning to 'astonished':",
+    "options": ["surprised", "bored", "calm", "angry"],
+    "correctAnswer": "surprised",
+    "level": "intermediate",
+    "topic": "Vocabulary"
+  },
+  {
+    "question": "In IELTS Listening, if you hear 'The seminar will last for two hours', how long will it last?",
+    "options": ["1 hour", "2 hours", "3 hours", "30 minutes"],
+    "correctAnswer": "2 hours",
+    "level": "beginner",
+    "topic": "Listening"
+  },
+  {
+    "question": "Choose the most formal way to start an IELTS Writing Task 2 essay on technology:",
+    "options": [
+      "Technology is cool.",
+      "This essay will examine the effects of technology on society.",
+      "I like technology.",
+      "People use computers."
+    ],
+    "correctAnswer": "This essay will examine the effects of technology on society.",
+    "level": "pro",
+    "topic": "Writing"
+  },
+  {
+    "question": "Which sentence is grammatically correct?",
+    "options": [
+      "I has finished my homework.",
+      "I have finished my homework.",
+      "I finishing my homework.",
+      "I had finishes my homework."
+    ],
+    "correctAnswer": "I have finished my homework.",
+    "level": "beginner",
+    "topic": "Grammar"
+  },
+  {
+    "question": "IELTS Speaking Part 1 question: 'Do you enjoy shopping?' Choose an appropriate answer:",
+    "options": [
+      "Yes, I enjoy shopping for clothes and groceries.",
+      "I hate shopping.",
+      "Shopping is boring.",
+      "I don't like anything."
+    ],
+    "correctAnswer": "Yes, I enjoy shopping for clothes and groceries.",
+    "level": "intermediate",
+    "topic": "Speaking"
+  },
+  {
+    "question": "Choose the correct preposition: 'The book is suitable ______ children.'",
+    "options": ["for", "to", "of", "at"],
+    "correctAnswer": "for",
+    "level": "beginner",
+    "topic": "Grammar"
+  },
+  {
+    "question": "Select the word closest in meaning to 'reluctant':",
+    "options": ["unwilling", "eager", "happy", "ready"],
+    "correctAnswer": "unwilling",
+    "level": "intermediate",
+    "topic": "Vocabulary"
+  },
+  {
+    "question": "In IELTS Reading, what is a 'heading matching' question type?",
+    "options": [
+      "Match headings to paragraphs",
+      "Fill in blanks",
+      "Multiple choice",
+      "Write an essay"
+    ],
+    "correctAnswer": "Match headings to paragraphs",
+    "level": "beginner",
+    "topic": "Reading"
+  },
+  {
+    "question": "Complete the sentence: 'If she had studied harder, she ______ passed the exam.'",
+    "options": ["will have", "would have", "would", "had"],
+    "correctAnswer": "would have",
+    "level": "pro",
+    "topic": "Grammar"
+  },
+  {
+    "question": "Choose the correct sentence for formal Writing Task 1:",
+    "options": [
+      "The graph illustrates the trend in sales over ten years.",
+      "The sales thingy is rising.",
+      "Sales increased over time.",
+      "The chart is cool."
+    ],
+    "correctAnswer": "The graph illustrates the trend in sales over ten years.",
+    "level": "pro",
+    "topic": "Writing"
+  },
+  {
+    "question": "Select the correct preposition: 'She is capable ______ solving complex problems.'",
+    "options": ["of", "for", "at", "in"],
+    "correctAnswer": "of",
+    "level": "beginner",
+    "topic": "Grammar"
+  },
+  {
+    "question": "IELTS Speaking Part 2 topic: 'Describe a memorable festival you attended.' Choose a good start:",
+    "options": [
+      "I would like to talk about Diwali, a festival I celebrated with my family.",
+      "I like festivals.",
+      "Festivals are fun.",
+      "I don't celebrate festivals."
+    ],
+    "correctAnswer": "I would like to talk about Diwali, a festival I celebrated with my family.",
+    "level": "intermediate",
+    "topic": "Speaking"
+  },
+  {
+    "question": "Select the word closest in meaning to 'significant':",
+    "options": ["important", "small", "irrelevant", "insignificant"],
+    "correctAnswer": "important",
+    "level": "intermediate",
+    "topic": "Vocabulary"
+  },
+  {
+    "question": "In IELTS Listening, if the speaker says 'The event will begin promptly at 10 a.m.', what does 'promptly' mean?",
+    "options": ["Late", "Exactly", "Soon", "Eventually"],
+    "correctAnswer": "Exactly",
+    "level": "beginner",
+    "topic": "Listening"
+  },
+  {
+    "question": "Which sentence is grammatically correct?",
+    "options": [
+      "They doesn't understand the instructions.",
+      "They don't understand the instructions.",
+      "They not understand the instructions.",
+      "They don't understands the instructions."
+    ],
+    "correctAnswer": "They don't understand the instructions.",
+    "level": "beginner",
+    "topic": "Grammar"
+  },
+  {
+    "question": "Choose the best way to start an IELTS Writing Task 2 conclusion:",
+    "options": [
+      "In conclusion, it is evident that...",
+      "So yeah, that's it.",
+      "In my opinion, done.",
+      "Well, finally..."
+    ],
+    "correctAnswer": "In conclusion, it is evident that...",
+    "level": "pro",
+    "topic": "Writing"
+  },
+  {
+    "question": "Complete the sentence: 'Had I arrived earlier, I ______ met the manager.'",
+    "options": ["would", "would have", "will", "had"],
+    "correctAnswer": "would have",
+    "level": "pro",
+    "topic": "Grammar"
+  },
+  {
+    "question": "IELTS Speaking Part 1 question: 'Do you like watching movies?' Choose an appropriate answer:",
+    "options": [
+      "Yes, I enjoy watching a variety of movies in my free time.",
+      "I don't watch anything.",
+      "Movies are boring.",
+      "I hate films."
+    ],
+    "correctAnswer": "Yes, I enjoy watching a variety of movies in my free time.",
+    "level": "intermediate",
+    "topic": "Speaking"
+  },
+  {
+    "question": "Select the word closest in meaning to 'frequent':",
+    "options": ["rare", "often", "slow", "occasional"],
+    "correctAnswer": "often",
+    "level": "intermediate",
+    "topic": "Vocabulary"
+  },
+  {
+    "question": "Choose the correct word: 'She is known ______ her kindness.'",
+    "options": ["for", "of", "with", "at"],
+    "correctAnswer": "for",
+    "level": "beginner",
+    "topic": "Grammar"
+  },
+  {
+    "question": "Select the word closest in meaning to 'complex':",
+    "options": ["complicated", "simple", "easy", "basic"],
+    "correctAnswer": "complicated",
+    "level": "intermediate",
+    "topic": "Vocabulary"
+  },
+  {
+    "question": "In IELTS Reading, what does 'skimming' mean?",
+    "options": [
+      "Reading quickly to get the general idea",
+      "Reading word by word",
+      "Ignoring headings",
+      "Writing notes"
+    ],
+    "correctAnswer": "Reading quickly to get the general idea",
+    "level": "beginner",
+    "topic": "Reading"
+  },
+  {
+    "question": "Complete the sentence: 'If he had practiced more, he ______ won the competition.'",
+    "options": ["will", "would", "would have", "had"],
+    "correctAnswer": "would have",
+    "level": "pro",
+    "topic": "Grammar"
+  },
+  {
+    "question": "Choose the correct sentence for Writing Task 1:",
+    "options": [
+      "The table shows a comparison of internet usage in different countries.",
+      "The table thing shows internet stuff.",
+      "Internet usage is high.",
+      "Countries have different internet."
+    ],
+    "correctAnswer": "The table shows a comparison of internet usage in different countries.",
+    "level": "pro",
+    "topic": "Writing"
+  },
+  {
+    "question": "Select the correct preposition: 'He is famous ______ his achievements.'",
+    "options": ["for", "of", "in", "at"],
+    "correctAnswer": "for",
+    "level": "beginner",
+    "topic": "Grammar"
+  },
+  {
+    "question": "IELTS Speaking Part 2 topic: 'Describe a teacher who influenced you.' Choose a good start:",
+    "options": [
+      "I would like to talk about my high school teacher, Mr. Smith, who had a great influence on me.",
+      "Teachers are nice.",
+      "I don't have a teacher.",
+      "Influence is important."
+    ],
+    "correctAnswer": "I would like to talk about my high school teacher, Mr. Smith, who had a great influence on me.",
+    "level": "intermediate",
+    "topic": "Speaking"
+  },
+  {
+    "question": "Select the word closest in meaning to 'crucial':",
+    "options": ["important", "unnecessary", "minor", "optional"],
+    "correctAnswer": "important",
+    "level": "intermediate",
+    "topic": "Vocabulary"
+  },
+  {
+    "question": "In IELTS Listening, if the speaker says 'The lecture has been canceled', what should you do?",
+    "options": [
+      "Attend the lecture",
+      "Skip the lecture",
+      "The lecture is canceled",
+      "Ignore the announcement"
+    ],
+    "correctAnswer": "The lecture is canceled",
+    "level": "beginner",
+    "topic": "Listening"
+  },
+  {
+    "question": "Which sentence is grammatically correct?",
+    "options": [
+      "He don't know the answer.",
+      "He doesn't know the answer.",
+      "He not know the answer.",
+      "He doesn't knows the answer."
+    ],
+    "correctAnswer": "He doesn't know the answer.",
+    "level": "beginner",
+    "topic": "Grammar"
+  },
+  {
+    "question": "Choose the best way to end an IELTS Writing Task 2 essay:",
+    "options": [
+      "In summary, the benefits outweigh the drawbacks.",
+      "So yeah, that's it.",
+      "Done with essay.",
+      "I think it's fine."
+    ],
+    "correctAnswer": "In summary, the benefits outweigh the drawbacks.",
+    "level": "pro",
+    "topic": "Writing"
+  }
+]

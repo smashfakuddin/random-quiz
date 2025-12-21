@@ -5,6 +5,7 @@ import { Badge } from "../ui/badge";
 import { Separator } from "../ui/separator";
 import { Button } from "../ui/button";
 import { ScrollArea } from "../ui/scroll-area";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 
 type Quiz = {
   _id: string;
@@ -43,7 +44,9 @@ export default function QuizSlider({ quizzes }: { quizzes: Quiz[] }) {
       <div className="max-w-6xl mx-auto my-10 grid grid-cols-1 lg:grid-cols-3 gap-6">
         <Card className="lg:col-span-1 h-fit sticky top-6">
           <CardHeader>
-            <CardTitle className="text-xl text-center font-semibold">Quiz Summary</CardTitle>
+            <CardTitle className="text-xl text-center font-semibold">
+              Quiz Summary
+            </CardTitle>
           </CardHeader>
 
           <CardContent className="space-y-4 text-center">
@@ -159,30 +162,31 @@ export default function QuizSlider({ quizzes }: { quizzes: Quiz[] }) {
       </div>
 
       <div className="flex justify-between mt-6">
-        <button
+        <Button
+
           onClick={() => setCurrentIndex((prev) => prev - 1)}
           disabled={currentIndex === 0}
-          className="px-4 py-2 border rounded disabled:opacity-50"
+          className="cursor-pointer"
         >
-          Previous
-        </button>
+         <ChevronLeft/> Previous
+        </Button>
 
         {currentIndex === quizzes.length - 1 ? (
-          <button
+          <Button
             onClick={() => setSubmitted(true)}
             disabled={!answers[currentQuiz._id]}
-            className="px-4 py-2 bg-black text-white rounded disabled:opacity-50"
+            className=" cursor-pointer"
           >
             Submit / Check Result
-          </button>
+          </Button>
         ) : (
-          <button
+          <Button
             onClick={() => setCurrentIndex((prev) => prev + 1)}
             disabled={!answers[currentQuiz._id]}
-            className="px-4 py-2 border rounded disabled:opacity-50"
+            className="cursor-pointer"
           >
-            Next
-          </button>
+            Next <ChevronRight/>
+          </Button>
         )}
       </div>
     </div>
