@@ -5,7 +5,7 @@ export default async function page() {
   // const quiz = await getRandomQuizzes();
   // console.log(quiz);
   return (
-    <div className="max-w-7xl mx-auto flex flex-col items-center justify-center h-[70vh]">
+    <div className="max-w-7xl mx-auto flex flex-col items-center justify-center h-screen">
       <QuizStarter />
     </div>
   );

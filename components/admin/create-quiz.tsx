@@ -119,7 +119,7 @@ export default function CreateQuiz() {
 
   return (
     <Card className="max-w-4xl ">
-      <CardHeader className="text-2xl font-bold mb-6">Create Quiz</CardHeader>
+      <CardHeader className=" font-bold text-center">Create Quiz</CardHeader>
 
       <CardContent className="">
         {quizzes.map((quiz, qIndex) => (

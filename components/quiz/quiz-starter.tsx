@@ -72,15 +72,15 @@ export default function QuizStarter() {
   };
 
   return (
-    <>
+    <div className="">
       {startQuiz ? (
-        <div className=" w-4xl">
+        <div className=" ">
           {quizzes.length > 0 && <QuizSlider quizzes={quizzes} />}
         </div>
       ) : (
         <Card className="w-full max-w-4xl">
-          <CardHeader>
-            <CardTitle className="text-4xl font-semibold">
+          <CardHeader className="text-center">
+            <CardTitle className="text-3xl font-semibold">
               Generate Quiz
             </CardTitle>
             <CardDescription>
@@ -178,6 +178,6 @@ export default function QuizStarter() {
           </CardFooter>
         </Card>
       )}
-    </>
+    </div>
   );
 }
