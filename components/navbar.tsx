@@ -12,12 +12,19 @@ export default function Navbar() {
         </Link>
 
         <ul className="flex gap-6 items-center">
-          <li className="font-medium text-gray-700 dark:text-gray-300 cursor-pointer hover:text-black dark:hover:text-white transition">
-            Home
-          </li>
-          <li className="font-medium text-gray-700 dark:text-gray-300 cursor-pointer hover:text-black dark:hover:text-white transition">
+          <Link
+            className="font-medium text-gray-700 dark:text-gray-300 cursor-pointer hover:text-black dark:hover:text-white transition"
+            href={"/admin"}
+          >
+            Admin
+          </Link>
+          <Link
+            className="font-medium text-gray-700 dark:text-gray-300 cursor-pointer hover:text-black dark:hover:text-white transition"
+            href={"/admin"}
+          >
             About
-          </li>
+          </Link>
+
           <ModeToggle />
         </ul>
       </div>

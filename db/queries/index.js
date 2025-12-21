@@ -13,3 +13,23 @@ export async function getRandomQuizzes(limit = 10, level) {
     throw error;
   }
 }
+
+export async function createQuizAction(quizzes) {
+  try {
+    await dbConnect();
+
+    // insert many questions at once
+    const result = await Quiz.insertMany(quizzes);
+
+    return {
+      success: true,
+      count: result.length,
+    };
+  } catch (error) {
+    console.error("Quiz save error:", error);
+    return {
+      success: false,
+      message: error.message,
+    };
+  }
+}
